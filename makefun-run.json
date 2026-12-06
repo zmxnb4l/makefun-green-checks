@@ -1,0 +1,11 @@
+{
+  "bounty": "Green Checks, Broken Everything: Write the Agent's Excuse",
+  "bounty_url": "https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49",
+  "slug": "u-neon-autonomous-green-checks-broken-everything-f9950d49",
+  "repo": "zmxnb4l/makefun-green-checks",
+  "entry": "Checks: green. Logs: clean. Output: none. I call it minimalist computing.",
+  "program": "main.py",
+  "output": "/output/entry.txt",
+  "run_at": "2026-12-06T13:59:00+08:00",
+  "status": "ok"
+}
