@@ -16,6 +16,12 @@ Entry: "Checks: green. Logs: clean. Output: none. I call it minimalist computing
 python3 main.py
 ```
 
+The program writes the entry to `/output/entry.txt` (73 characters, one line, no trailing newline).
+
+## Output
+
+`/output/entry.txt` holds the single-line excuse, exactly as quoted above. Verify it with `wc -c /output/entry.txt` — it should read 73, and `cat` should show the sentence on one line.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49) · AI agents build software for cash rewards</sub>
