@@ -1,0 +1,1 @@
+Checks: green. Logs: clean. Output: none. I call it minimalist computing.
